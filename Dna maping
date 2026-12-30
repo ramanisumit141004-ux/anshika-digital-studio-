@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumit Singh | Digital Portfolio</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #0b0b12;
+  color: white;
+  line-height: 1.7;
+}
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292938;
+}
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #a78bfa;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+.hero {
+  padding: 100px 8%;
+  text-align: center;
+}
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.2;
+  margin: 15px 0;
+}
+.hero h1 span {
+  color: #a78bfa;
+}
+.hero p {
+  color: #b8b8c8;
+  max-width: 600px;
+  margin: 15px auto;
+}
+.tag {
+  color: #a78bfa;
+  letter-spacing: 3px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #8b5cf6;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+section {
+  padding: 65px 8%;
+}
+h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+.about {
+  text-align: center;
+  color: #c5c5d2;
+  max-width: 750px;
+  margin: auto;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #171724;
+  padding: 25px;
+  border: 1px solid #29293a;
+  border-radius: 14px;
+}
+.card h3 {
+  color: #a78bfa;
+  margin-bottom: 10px;
+}
+.card p {
+  color: #b8b8c8;
+  font-size: 14px;
+}
+.contact {
+  text-align: center;
+  background: #141421;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #999;
+  border-top: 1px solid #292938;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SUMIT.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">WELCOME TO MY PORTFOLIO</div>
+  <h1>Hi, I'm <span>Sumit Singh</span></h1>
+  <h2 style="font-size:23px;color:#ccc">
+    Digital Marketing Enthusiast
+  </h2>
+  <p>
+    I am passionate about digital marketing,
+    creative content and learning new technologies.
+    Welcome to my digital portfolio.
+  </p>
+  <a class="btn" href="#about">Explore My Portfolio</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <p>
+      Hello! My name is Sumit Singh.
+      I have completed my 12th education and
+      I am interested in business, digital marketing
+      and creative projects. I enjoy learning new
+      skills and exploring digital opportunities.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Digital Marketing</h3>
+      <p>Learning online marketing and brand promotion.</p>
+    </div>
+    <div class="card">
+      <h3>Social Media</h3>
+      <p>Exploring social media content and growth.</p>
+    </div>
+    <div class="card">
+      <h3>Creative Content</h3>
+      <p>Interested in creative ideas and content creation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Project 01</h3>
+      <p>Add your first digital marketing project here.</p>
+    </div>
+    <div class="card">
+      <h3>Project 02</h3>
+      <p>Add your social media project here.</p>
+    </div>
+    <div class="card">
+      <h3>Project 03</h3>
+      <p>Add your creative content project here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Let's Connect</h2>
+  <p>Connect with me on Instagram.</p>
+  <a class="btn"
+  href="https://www.instagram.com/sumit_singh7540/"
+  target="_blank">
+  Visit My Instagram
+  </a>
+</section>
+
+<footer>
+  © 2026 Sumit Singh | My Digital Portfolio
+</footer>
+
+</body>
+</html>
