@@ -4,198 +4,176 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sumit Singh | Digital Portfolio</title>
+<title>Sumit Singh | Creative Portfolio</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Arial,sans-serif;
+background:#090911;color:#fff;line-height:1.7
 }
-body {
-  font-family: Arial, sans-serif;
-  background: #0b0b12;
-  color: white;
-  line-height: 1.7;
+header{
+display:flex;justify-content:space-between;
+align-items:center;padding:20px 8%;
+position:sticky;top:0;background:#10101bee;
+z-index:10;border-bottom:1px solid #29293a
 }
-header {
-  padding: 22px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #292938;
+.logo{font-size:25px;font-weight:bold;color:#a78bfa}
+nav a{color:#ddd;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{
+min-height:85vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+padding:65px 20px;
+background:radial-gradient(ellipse at top,#292044,#090911 65%)
 }
-.logo {
-  font-size: 23px;
-  font-weight: bold;
-  color: #a78bfa;
+.avatar{
+width:115px;height:115px;border-radius:50%;
+display:grid;place-items:center;
+font-size:38px;font-weight:bold;
+background:linear-gradient(135deg,#a78bfa,#5b21b6);
+border:4px solid #c4b5fd;margin-bottom:25px
 }
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 18px;
-  font-size: 14px;
+.tag{color:#b99aff;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(38px,7vw,65px);line-height:1.2;margin:15px 0}
+h1 span{color:#a78bfa}
+.hero p{max-width:620px;color:#bbb;margin:15px auto}
+.btn{
+display:inline-block;background:#8b5cf6;color:white;
+padding:12px 25px;border-radius:8px;text-decoration:none;
+margin:10px 5px;transition:.2s
 }
-.hero {
-  padding: 100px 8%;
-  text-align: center;
+.btn:hover{background:#7040d8;transform:translateY(-2px)}
+.btn-outline{background:transparent;border:1px solid #a78bfa}
+section{padding:75px 8%}
+.heading{text-align:center;font-size:32px;margin-bottom:35px}
+.about{max-width:750px;text-align:center;margin:auto;color:#bbb}
+.cards{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px
 }
-.hero h1 {
-  font-size: clamp(38px, 7vw, 65px);
-  line-height: 1.2;
-  margin: 15px 0;
+.card{
+background:#171724;padding:25px;border-radius:15px;
+border:1px solid #303044;transition:.25s
 }
-.hero h1 span {
-  color: #a78bfa;
+.card:hover{transform:translateY(-5px);border-color:#9b7aff}
+.card h3{color:#b99aff;margin-bottom:10px}
+.card p{color:#bbb;font-size:14px}
+.icon{font-size:28px;margin-bottom:12px}
+.tag-small{
+display:inline-block;color:#c4b5fd;background:#30234b;
+padding:4px 10px;border-radius:20px;font-size:11px;margin-top:15px
 }
-.hero p {
-  color: #b8b8c8;
-  max-width: 600px;
-  margin: 15px auto;
-}
-.tag {
-  color: #a78bfa;
-  letter-spacing: 3px;
-}
-.btn {
-  display: inline-block;
-  padding: 12px 25px;
-  background: #8b5cf6;
-  color: white;
-  border-radius: 8px;
-  text-decoration: none;
-  margin-top: 20px;
-}
-section {
-  padding: 65px 8%;
-}
-h2 {
-  text-align: center;
-  font-size: 32px;
-  margin-bottom: 30px;
-}
-.about {
-  text-align: center;
-  color: #c5c5d2;
-  max-width: 750px;
-  margin: auto;
-}
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-.card {
-  background: #171724;
-  padding: 25px;
-  border: 1px solid #29293a;
-  border-radius: 14px;
-}
-.card h3 {
-  color: #a78bfa;
-  margin-bottom: 10px;
-}
-.card p {
-  color: #b8b8c8;
-  font-size: 14px;
-}
-.contact {
-  text-align: center;
-  background: #141421;
-}
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #999;
-  border-top: 1px solid #292938;
+.contact{text-align:center;background:#151522}
+.contact p{color:#bbb}
+footer{text-align:center;padding:25px;color:#888;border-top:1px solid #29293a}
+@media(max-width:600px){
+header{padding:15px 5%;flex-wrap:wrap;gap:10px}
+nav a{margin-left:10px;font-size:12px}
+section{padding:55px 6%}
 }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">SUMIT.</div>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-  </nav>
+<div class="logo">SUMIT.</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
 <div class="hero">
-  <div class="tag">WELCOME TO MY PORTFOLIO</div>
-  <h1>Hi, I'm <span>Sumit Singh</span></h1>
-  <h2 style="font-size:23px;color:#ccc">
-    Digital Marketing Enthusiast
-  </h2>
-  <p>
-    I am passionate about digital marketing,
-    creative content and learning new technologies.
-    Welcome to my digital portfolio.
-  </p>
-  <a class="btn" href="#about">Explore My Portfolio</a>
+<div class="avatar">SS</div>
+<div class="tag">WELCOME TO MY CREATIVE WORLD</div>
+<h1>Hi, I'm <span>Sumit Singh</span></h1>
+<h3>Digital Marketing & AI Content Creator</h3>
+<p>
+I am passionate about digital marketing, AI video creation,
+social media content and creative design.
+I love learning new skills and turning creative ideas into digital projects.
+</p>
+<a class="btn" href="#projects">Explore My Work</a>
+<a class="btn btn-outline"
+href="https://www.instagram.com/sumit_singh7540/"
+target="_blank">Instagram Profile</a>
 </div>
 
 <section id="about">
-  <h2>About Me</h2>
-  <div class="about">
-    <p>
-      Hello! My name is Sumit Singh.
-      I have completed my 12th education and
-      I am interested in business, digital marketing
-      and creative projects. I enjoy learning new
-      skills and exploring digital opportunities.
-    </p>
-  </div>
+<h2 class="heading">About Me</h2>
+<div class="about">
+<p>
+Hello! I'm Sumit Singh. I have completed my 12th education
+and have a strong interest in business, digital marketing
+and AI technology. I enjoy creating digital content,
+exploring new tools and improving my creative skills.
+This portfolio showcases my learning journey and practice projects.
+</p>
+</div>
 </section>
 
 <section id="skills">
-  <h2>My Skills</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Digital Marketing</h3>
-      <p>Learning online marketing and brand promotion.</p>
-    </div>
-    <div class="card">
-      <h3>Social Media</h3>
-      <p>Exploring social media content and growth.</p>
-    </div>
-    <div class="card">
-      <h3>Creative Content</h3>
-      <p>Interested in creative ideas and content creation.</p>
-    </div>
-  </div>
+<h2 class="heading">My Skills & Interests</h2>
+<div class="cards">
+<div class="card">
+<div class="icon">📱</div>
+<h3>Social Media</h3>
+<p>Exploring Instagram content, social media trends and digital growth.</p>
+</div>
+<div class="card">
+<div class="icon">🤖</div>
+<h3>AI Video Creation</h3>
+<p>Creating and experimenting with AI video tools and creative prompts.</p>
+</div>
+<div class="card">
+<div class="icon">🎨</div>
+<h3>Creative Design</h3>
+<p>Practising thumbnails, visual concepts and creative content design.</p>
+</div>
+<div class="card">
+<div class="icon">📈</div>
+<h3>Digital Marketing</h3>
+<p>Learning online marketing, branding and content strategies.</p>
+</div>
+</div>
 </section>
 
 <section id="projects">
-  <h2>My Projects</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Project 01</h3>
-      <p>Add your first digital marketing project here.</p>
-    </div>
-    <div class="card">
-      <h3>Project 02</h3>
-      <p>Add your social media project here.</p>
-    </div>
-    <div class="card">
-      <h3>Project 03</h3>
-      <p>Add your creative content project here.</p>
-    </div>
-  </div>
+<h2 class="heading">My Creative Projects</h2>
+<div class="cards">
+<div class="card">
+<div class="icon">🎬</div>
+<h3>AI Video Tutorials</h3>
+<p>Personal practice projects exploring AI video creation using Google Flow.</p>
+<span class="tag-small">AI Content</span>
+</div>
+<div class="card">
+<div class="icon">🖼️</div>
+<h3>Instagram Thumbnails</h3>
+<p>Creative thumbnail concepts and visual designs for social media.</p>
+<span class="tag-small">Graphic Design</span>
+</div>
+<div class="card">
+<div class="icon">📲</div>
+<h3>Social Media Content</h3>
+<p>Exploring engaging content ideas and digital storytelling.</p>
+<span class="tag-small">Content Creation</span>
+</div>
+</div>
 </section>
 
-<section class="contact">
-  <h2>Let's Connect</h2>
-  <p>Connect with me on Instagram.</p>
-  <a class="btn"
-  href="https://www.instagram.com/sumit_singh7540/"
-  target="_blank">
-  Visit My Instagram
-  </a>
+<section id="contact" class="contact">
+<h2 class="heading">Let's Connect</h2>
+<p>Interested in my creative work? Visit my Instagram profile.</p>
+<a class="btn"
+href="https://www.instagram.com/sumit_singh7540/"
+target="_blank">Contact on Instagram</a>
 </section>
 
 <footer>
-  © 2026 Sumit Singh | My Digital Portfolio
+© 2026 Sumit Singh | Creative Digital Portfolio
 </footer>
 
 </body>
